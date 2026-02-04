@@ -1,0 +1,35 @@
+# 강의장 클라이언트 설정 예시
+# URL 설정 시 자동 생성됨
+
+# API 인증 (자동 발급)
+api_key: "sk_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+# 강의장 정보
+classroom_name: "멀티미디어실"
+config_id: 3
+course_name: "KDT 언어지능 7기"
+folder_name: "언어지능7차"  # 서버 업로드 폴더명
+
+# 녹화 설정
+recording_folder: "C:\\record"
+uploaded_folder: "C:\\record_save"
+extensions:
+  - ".mp4"
+  - ".mkv"
+  - ".avi"
+  - ".mov"
+
+# 서버 설정
+server_url: "https://mp.smhrd.or.kr"
+
+# rclone 설정
+rclone:
+  remote_name: "lms-sftp"
+  bandwidth_limit: "0"  # 0 = 무제한, 또는 "50M" = 50MB/s 제한
+
+# SFTP 설정 (URL 설정 시 자동 포함)
+sftp:
+  host: "mp.smhrd.or.kr"
+  user: "lms_upload"
+  pass: "비밀번호"  # setup_rclone.bat 실행 시 자동 설정
+  path: "/mnt/data/KDT/녹화영상"

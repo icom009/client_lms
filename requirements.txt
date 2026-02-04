@@ -1,0 +1,6 @@
+# 강의장 클라이언트 필수 패키지
+requests>=2.28.0
+pyyaml>=6.0
+
+# rclone은 별도 설치 필요
+# https://rclone.org/downloads/
